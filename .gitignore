@@ -6,3 +6,9 @@ backend/data/users/
 backend/data/audio/
 backend/data/clés.txt
 backend/data/clés.txt
+# Secrets
+backend/data/clés.txt
+*.env
+*.env.local
+*.pem
+*.key
