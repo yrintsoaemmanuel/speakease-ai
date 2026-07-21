@@ -1,0 +1,211 @@
+.progress-dashboard {
+    background: rgba(8, 7, 24, 0.5);
+    border: 1px solid rgba(0, 240, 255, 0.2);
+    border-radius: 16px;
+    padding: 18px;
+    margin-top: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+.progress-dashboard h3 {
+    color: #00f0ff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: 1.5px;
+}
+
+.stats-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+    border-color: rgba(0, 240, 255, 0.25);
+    background: rgba(0, 240, 255, 0.02);
+}
+
+.stat-card i {
+    font-size: 18px;
+    margin-right: 0;
+}
+
+.text-cyan {
+    color: #00f0ff;
+    filter: drop-shadow(0 0 5px rgba(0, 240, 255, 0.5));
+}
+
+.stat-value {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    color: #00f0ff;
+    text-shadow: 0 0 8px rgba(0, 240, 255, 0.4);
+}
+
+.stat-label {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.6);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Score cards stacked */
+.score-card {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+}
+
+.score-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.score-header span {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+}
+
+.score-header i {
+    font-size: 13px;
+    margin-right: 6px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.score-percentage {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    color: #fff !important;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    border-radius: 10px;
+    transition: width 0.8s cubic-bezier(0.1, 0.8, 0.25, 1);
+}
+
+/* Neon Gradients for scores */
+.bar-fluency {
+    background: linear-gradient(90deg, #4ade80, #00f0ff);
+    box-shadow: 0 0 6px rgba(0, 240, 255, 0.6);
+}
+
+.bar-confidence {
+    background: linear-gradient(90deg, #00f0ff, #d500f9);
+    box-shadow: 0 0 6px rgba(213, 0, 249, 0.6);
+}
+
+.bar-pronunciation {
+    background: linear-gradient(90deg, #d500f9, #f50057);
+    box-shadow: 0 0 6px rgba(245, 0, 87, 0.6);
+}
+
+/* Level details */
+.level-info {
+    background: linear-gradient(135deg, rgba(213, 0, 249, 0.08), rgba(0, 240, 255, 0.08));
+    border: 1px solid rgba(0, 240, 255, 0.15);
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.level-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    background: rgba(255, 214, 0, 0.15);
+    border: 1px solid #ffd600;
+    border-radius: 20px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #ffd600;
+    letter-spacing: 0.5px;
+    box-shadow: 0 0 8px rgba(255, 214, 0, 0.2);
+}
+
+.level-message {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 8px;
+    line-height: 1.4;
+}
+
+/* Recommendations Card */
+.recommendations-section {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.rec-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    color: #ffd600;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.rec-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.rec-tag {
+    font-size: 11px;
+    background: rgba(255, 214, 0, 0.05);
+    border: 1px solid rgba(255, 214, 0, 0.2);
+    color: rgba(255, 255, 255, 0.85);
+    padding: 3px 8px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.rec-tag i {
+    font-size: 9px;
+    color: #ffd600;
+}
+
+.session-info {
+    text-align: center;
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.4);
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 1px;
+    padding-top: 5px;
+}

@@ -1,0 +1,218 @@
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.login-card {
+    background: rgba(10, 10, 20, 0.8);
+    backdrop-filter: blur(20px);
+    border-radius: 40px;
+    padding: 50px 40px;
+    max-width: 500px;
+    width: 100%;
+    border: 1px solid rgba(224, 64, 251, 0.3);
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.logo-wrapper { text-align: center; margin-bottom: 40px; cursor: pointer; transition: transform 0.3s; }
+.logo-wrapper:hover { transform: scale(1.05); }
+.logo-animation { position: relative; display: inline-block; }
+
+.sound-waves {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+.sound-waves span {
+    width: 4px;
+    background: linear-gradient(135deg, #00E5FF, #E040FB);
+    border-radius: 2px;
+    animation: wave 1s ease-in-out infinite;
+}
+.sound-waves span:nth-child(1) { animation-delay: 0s; height: 15px; }
+.sound-waves span:nth-child(2) { animation-delay: 0.1s; height: 25px; }
+.sound-waves span:nth-child(3) { animation-delay: 0.2s; height: 35px; }
+.sound-waves span:nth-child(4) { animation-delay: 0.3s; height: 25px; }
+.sound-waves span:nth-child(5) { animation-delay: 0.4s; height: 15px; }
+
+@keyframes wave {
+    0%, 100% { height: 15px; opacity: 0.3; }
+    50% { height: 40px; opacity: 1; }
+}
+
+.logo-text { font-size: 28px; font-weight: 800; background: linear-gradient(135deg, #E040FB, #00E5FF, #FF6B2B); -webkit-background-clip: text; background-clip: text; color: transparent; margin-top: 20px; }
+.replay-hint { font-size: 12px; color: rgba(255,255,255,0.5); margin-top: 8px; }
+.login-form { display: flex; flex-direction: column; gap: 25px; }
+.form-group label { display: block; margin-bottom: 10px; color: rgba(255,255,255,0.9); font-weight: 600; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; }
+.form-group input { width: 100%; padding: 15px 20px; background: rgba(255,255,255,0.05); border: 2px solid rgba(224,64,251,0.3); border-radius: 20px; color: white; font-size: 16px; transition: all 0.3s; }
+.form-group input:focus { outline: none; border-color: #00E5FF; box-shadow: 0 0 20px rgba(0,229,255,0.3); }
+.gender-options { display: flex; gap: 15px; flex-wrap: wrap; }
+.gender-option { flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 12px; background: rgba(255,255,255,0.05); border: 2px solid rgba(255,107,43,0.3); border-radius: 15px; cursor: pointer; transition: all 0.3s; }
+.gender-option input { display: none; }
+.gender-option span { color: white; font-weight: 500; }
+.gender-option:has(input:checked) { background: linear-gradient(135deg, rgba(224,64,251,0.3), rgba(0,229,255,0.3)); border-color: #E040FB; }
+.start-btn { background: linear-gradient(135deg, #E040FB, #00E5FF, #FF6B2B); border: none; padding: 16px 30px; border-radius: 30px; color: white; font-size: 18px; font-weight: 700; cursor: pointer; transition: all 0.3s; margin-top: 10px; display: flex; align-items: center; justify-content: center; gap: 10px; }
+.start-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(224,64,251,0.4); }
+.features-footer { display: flex; justify-content: space-around; margin-top: 40px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); }
+.feature-item { display: flex; flex-direction: column; align-items: center; gap: 8px; color: rgba(255,255,255,0.7); font-size: 12px; }
+
+@media (max-width: 768px) {
+    .login-card { padding: 30px 20px; margin: 15px; }
+    .logo-text { font-size: 22px; }
+    .gender-options { flex-direction: column; }
+    .feature-item { font-size: 10px; }
+}
+
+
+
+.error-message {
+    background: rgba(255, 80, 80, 0.2);
+    border-left: 3px solid #ff5050;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 12px;
+    color: #ffaaaa;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.toggle-auth {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.toggle-auth span {
+    color: #00E5FF;
+    cursor: pointer;
+    font-size: 12px;
+    text-decoration: underline;
+    opacity: 0.8;
+    transition: 0.2s;
+}
+
+.toggle-auth span:hover {
+    opacity: 1;
+}
+
+
+
+/* Password toggle button */
+.password-group {
+    position: relative;
+}
+
+.password-input-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.password-input-wrapper input {
+    flex: 1;
+    padding-right: 45px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.2s;
+    padding: 0;
+}
+
+.toggle-password:hover {
+    color: #00E5FF;
+}
+
+
+
+.password-group {
+    position: relative;
+}
+.password-input-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.password-input-wrapper input {
+    flex: 1;
+    padding-right: 45px;
+}
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.2s;
+}
+.toggle-password:hover {
+    color: #00E5FF;
+}
+
+.password-group {
+    position: relative;
+}
+.password-input-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.password-input-wrapper input {
+    flex: 1;
+    padding-right: 45px;
+}
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.2s;
+}
+.toggle-password:hover {
+    color: #00E5FF;
+}
+/* src/components/Login.module.css */
+.loginContainer {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.loginCard {
+    background: rgba(10, 10, 20, 0.8);
+    backdrop-filter: blur(20px);
+    border-radius: 40px;
+    padding: 50px 40px;
+    max-width: 500px;
+    width: 100%;
+    border: 1px solid rgba(224, 64, 251, 0.3);
+}
+/* ... tous les autres styles */

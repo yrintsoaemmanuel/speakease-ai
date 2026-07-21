@@ -1,0 +1,117 @@
+/* src/components/ThemeSelector.module.css */
+.themeSelector {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.themeSelector h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.searchBar {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 25px;
+    padding: 0 15px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(0, 229, 255, 0.2);
+}
+
+.searchBar i {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.searchBar input {
+    flex: 1;
+    padding: 10px;
+    background: none;
+    border: none;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+.themesList {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.themeCategory {
+    margin-bottom: 20px;
+}
+
+.categoryTitle {
+    color: #FFB830;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.categoryItems {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.themeBtn {
+    padding: 6px 12px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(224, 64, 251, 0.3);
+    border-radius: 15px;
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.themeBtn:hover {
+    background: rgba(0, 229, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.themeBtn.active {
+    background: linear-gradient(135deg, #E040FB, #00E5FF);
+    border-color: #E040FB;
+}
+
+.allThemes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.showAllBtn {
+    width: 100%;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 107, 43, 0.3);
+    border-radius: 15px;
+    color: white;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.showAllBtn:hover {
+    background: rgba(255, 107, 43, 0.2);
+}
+
+@media (max-width: 768px) {
+    .themeSelector {
+        padding: 12px;
+    }
+    .categoryItems {
+        gap: 6px;
+    }
+    .themeBtn {
+        padding: 5px 10px;
+        font-size: 11px;
+    }
+}
